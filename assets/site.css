@@ -125,3 +125,11 @@ footer h4{margin:0 0 10px;font:700 12px/1 var(--display);letter-spacing:.16em;te
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer a{color:var(--grey)}
 footer .legal{margin-top:28px;display:grid;gap:6px;font-size:13px}
+
+/* Cursors: no text caret anywhere (a browser's caret browsing shows one on any text); design type (headings, display
+   labels, buttons, chips) keeps the arrow and is not selected by a click; body text keeps the usual text cursor. */
+html{caret-color:transparent}
+input,textarea,[contenteditable]{caret-color:auto}
+h1,h2,h3,h4,.osd,.kicker,.chip,.btn,.brand,.tag,.price,.tagline,.numbers b,.views b,.views em,.steps b,.top nav,figcaption,
+.corners,.bottom,summary,footer h4{cursor:default;-webkit-user-select:none;user-select:none}
+a,a *,summary{cursor:pointer}
